@@ -14,7 +14,7 @@
     "@sentry/tracing": "7.120.4",
     "@sentry/vue": "7.120.4",
     "axios": "0.30.3",
-    "bootstrap": "5.3.8",
+    "bootstrap": "5.3.9",
     "core-js": "3.50.0",
     "npm-check-updates": "16.3.25",
     "qrcode.vue": "3.10.0",
