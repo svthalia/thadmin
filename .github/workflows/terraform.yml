@@ -44,7 +44,7 @@ jobs:
     - name: Setup Terraform
       uses: hashicorp/setup-terraform@v2
       with:
-        terraform_version: 0.14.10
+        terraform_version: v0.15.5
 
     - name: Terraform Format
       id: fmt
@@ -148,7 +148,7 @@ jobs:
     - name: Setup Terraform
       uses: hashicorp/setup-terraform@v2
       with:
-        terraform_version: 0.14.10
+        terraform_version: v0.15.5
 
     - name: Get yarn cache directory path
       id: yarn-cache-dir-path
@@ -206,7 +206,7 @@ jobs:
     - name: Setup Terraform
       uses: hashicorp/setup-terraform@v2
       with:
-        terraform_version: 0.14.10
+        terraform_version: v0.15.5
 
     - name: Get yarn cache directory path
       id: yarn-cache-dir-path
@@ -254,7 +254,7 @@ jobs:
     - name: Setup Terraform
       uses: hashicorp/setup-terraform@v2
       with:
-        terraform_version: 0.14.10
+        terraform_version: v0.15.5
 
     - name: Get yarn cache directory path
       id: yarn-cache-dir-path
