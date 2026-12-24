@@ -16,7 +16,7 @@
     "axios": "0.30.3",
     "bootstrap": "5.3.9",
     "core-js": "3.52.0",
-    "npm-check-updates": "16.3.25",
+    "npm-check-updates": "23.1.0",
     "qrcode.vue": "3.11.1",
     "vue": "3.5.48",
     "vue-class-component": "8.0.0-rc.1",
